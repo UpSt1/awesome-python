@@ -1,4 +1,4 @@
-site_install:
+site_install: 
 	pip install -r requirements.txt
 
 site_link:
