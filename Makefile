@@ -1,4 +1,4 @@
-site_install:
+site_install: 
 	pip install -r requirements.txt
 
 site_link:
@@ -12,4 +12,5 @@ site_build: site_link
 
 site_deploy: site_link
 	mkdocs gh-deploy --clean
+
 
