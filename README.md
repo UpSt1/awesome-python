@@ -1,4 +1,4 @@
-# Awesome Python [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# Awesome Python [![Awesome] (https://cdn.rawgit.com/sindresorhus/awesome/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 An opinionated list of awesome Python frameworks, libraries, software and resources.
 
